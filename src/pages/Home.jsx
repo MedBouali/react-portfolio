@@ -1,12 +1,12 @@
-import { Container } from "@/components/ui"
-import { Hero } from "@/features/home"
+import { Container } from "@/components/ui";
+import { Hero } from "@/features/home";
 
 function Home() {
-    return (
-        <Container>
-            <Hero />
-        </Container>
-    )
+  return (
+    <Container>
+      <Hero />
+    </Container>
+  );
 }
 
-export default Home
+export default Home;

@@ -20,8 +20,16 @@ function Button({
     const styles = `${baseStyles} ${variants[variant]} ${className}`
 
     if (to) {
+        if (/^(https?:)?\/\//.test(to) || /\.(pdf|zip|docx?)($|\?)/i.test(to)) {
+            return (
+                <a href={to} className={styles} {...props}>
+                    {children}
+                </a>
+            )
+        }
+
         return (
-            <Link to={to} className={styles}>
+            <Link to={to} className={styles} {...props}>
                 {children}
             </Link>
         )

@@ -4,9 +4,11 @@ import {
     EducationItem,
     LanguagesList,
     CertificationsList,
+    SkillsList,
     EXPERIENCE,
     EDUCATION,
     LANGUAGES,
+    SKILLS,
     CERTIFICATIONS,
 } from "@/features/resume"
 import { CardSection, Button } from "@/components/ui"
@@ -36,6 +38,10 @@ function ResumeContent() {
                         {EDUCATION.map((education, i) => (
                             <EducationItem key={i} education={education} />
                         ))}
+                    </ResumeSection>
+
+                    <ResumeSection title="Skills">
+                        <SkillsList skills={SKILLS} />
                     </ResumeSection>
 
                     <ResumeSection title="Languages">

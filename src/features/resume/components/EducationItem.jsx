@@ -15,6 +15,12 @@ function EducationItem({ education }) {
             <motion.p className="text-sm text-muted-foreground" {...fadeIn(0.4)}>
                 {education.location}
             </motion.p>
+
+            {education.period &&
+                <motion.p className="text-sm text-muted-foreground" {...fadeIn(0.5)}>
+                    {education.period}
+                </motion.p>
+            }
         </div>
     )
 }

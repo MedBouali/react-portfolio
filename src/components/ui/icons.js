@@ -24,7 +24,10 @@ import {
     SiMui,
     SiSymfony,
     SiMysql,
-    SiNpm
+    SiNpm,
+    SiTypescript,
+    SiGitlab,
+    SiFirebase
 } from "react-icons/si"
 
 export {
@@ -50,6 +53,9 @@ export {
     SiSymfony,
     SiMysql,
     SiNpm,
+    SiTypescript,
+    SiGitlab,
+    SiFirebase,
     RiJavascriptFill,
     DiJava
 }

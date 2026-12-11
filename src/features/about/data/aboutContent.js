@@ -1,7 +1,7 @@
 export const ABOUT_CONTENT = [
-    "I'm a junior frontend developer with a bachelor's degree in Computer Science. I enjoy building web applications and focusing mainly on frontend development, especially with React and Next.js.",
-    "I started coding after high school back in 2014, simply out of curiosity. What started as interest quickly turned into a passion because I found it both fun and creative to build things that run on the web.",
-    "Over time, I've worked with technologies like React, Next.js, and Tailwind CSS, which I use to build clean and responsive user interfaces. I enjoy turning ideas into simple, usable, and well-structured web experiences.",
-    "I've completed three internships, with the most recent one being the most impactful, it taught me a lot about real-world development practices and working in a team environment. I've also done freelance work (mostly outside of React) and built several personal projects to keep improving my skills.",
-    "Right now, I'm focused on growing as a frontend developer and looking for opportunities where I can contribute, learn, and improve in a real development environment.",
-]
+  "I'm a Frontend Developer with a Bachelor's degree in Computer Science, passionate about building modern web applications and creating intuitive user experiences. My primary focus is frontend development, particularly with React and Next.js.",
+  "My journey into programming began in 2014, shortly after high school, driven by curiosity and a desire to understand how things work on the web. What started as a simple interest gradually developed into a passion for creating interactive and meaningful digital experiences.",
+  "Over the years, I've worked with technologies such as React, Next.js, and Tailwind CSS to build clean, responsive, and user-friendly interfaces. I enjoy transforming ideas into functional applications, with an emphasis on reusable components, maintainable code, and thoughtful design.",
+  "Through freelance work and personal projects, I've gained hands-on experience building web applications, exploring different technologies, and solving practical development challenges. These experiences have helped me strengthen my technical skills and develop a better understanding of the software development process.",
+  "I'm continuously looking to grow as a developer, take on new challenges, and contribute to meaningful projects where I can apply my skills, collaborate with others, and continue developing professionally.",
+];

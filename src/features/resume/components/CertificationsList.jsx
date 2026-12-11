@@ -8,7 +8,7 @@ function CertificationsList({ certifications }) {
                 <motion.div key={cert.name} {...fadeIn(0.2 + i * 0.1)}>
                     <p className="text-sm font-medium">{cert.name}</p>
                     <p className="text-xs text-muted-foreground">
-                        {cert.issuer} • {cert.date}
+                        {cert.date ? `${cert.issuer} • ${cert.date}` : cert.issuer}
                     </p>
                 </motion.div>
             ))}
