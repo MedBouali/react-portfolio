@@ -37,5 +37,16 @@
       "Through freelance work and personal projects, I've gained hands-on experience building web applications, exploring different technologies, and solving practical development challenges. These experiences have helped me strengthen my technical skills and develop a better understanding of the software development process.",
       "I'm continuously looking to grow as a developer, take on new challenges, and contribute to meaningful projects where I can apply my skills, collaborate with others, and continue developing professionally."
     ]
+  },
+  "skills": {
+    "eyebrow": "Skills",
+    "title": "Tech Stack",
+    "groups": {
+      "frontend": "Frontend",
+      "ui": "UI & Styling",
+      "backend": "Backend",
+      "tools": "Tools",
+      "other": "Other"
+    }
   }
 }

@@ -37,5 +37,16 @@
       "Grâce à mes missions en freelance et à mes projets personnels, j'ai acquis une expérience pratique dans le développement d'applications web, l'exploration de différentes technologies et la résolution de problèmes concrets. Ces expériences m'ont permis de renforcer mes compétences techniques et de mieux comprendre le processus de développement logiciel.",
       "Je cherche constamment à progresser en tant que développeur, à relever de nouveaux défis et à contribuer à des projets enrichissants dans lesquels je peux mettre mes compétences à profit, collaborer avec d'autres personnes et continuer à évoluer professionnellement."
     ]
+  },
+  "skills": {
+    "eyebrow": "Compétences",
+    "title": "Technologies",
+    "groups": {
+      "frontend": "Frontend",
+      "ui": "UI & Design",
+      "backend": "Backend",
+      "tools": "Outils",
+      "other": "Autres"
+    }
   }
 }
