@@ -1,22 +1,25 @@
-import { motion } from "framer-motion"
-import { fadeIn } from "@/lib/animations"
-import { ContactForm } from "@/features/contact"
+import { useTranslation } from "react-i18next";
+import { motion } from "framer-motion";
+import { fadeIn } from "@/lib/animations";
+import { ContactForm } from "@/features/contact";
 
 function ContactContent() {
-    return (
-        <div className="mx-auto w-full max-w-xl text-center space-y-4">
-            <motion.p
-                className="text-sm text-muted-foreground leading-relaxed"
-                {...fadeIn(0.3)}
-            >
-                Open to opportunities and collaborations.
-                <br />
-                Send a message and I'll get back to you soon.
-            </motion.p>
+  const { t } = useTranslation();
 
-            <ContactForm />
-        </div>
-    )
+  return (
+    <div className="mx-auto w-full max-w-xl text-center space-y-4">
+      <motion.p
+        className="text-sm text-muted-foreground leading-relaxed"
+        {...fadeIn(0.3)}
+      >
+        {t("contact.description")}
+        <br />
+        {t("contact.subDescription")}
+      </motion.p>
+
+      <ContactForm />
+    </div>
+  );
 }
 
-export default ContactContent
+export default ContactContent;

@@ -161,5 +161,20 @@
         "Beginner, currently learning": "Débutant, en cours d'apprentissage"
       }
     }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Me contacter",
+    "description": "Ouvert aux opportunités et aux collaborations.",
+    "subDescription": "Envoyez-moi un message et je vous répondrai dès que possible.",
+    "form": {
+      "name": "Votre nom",
+      "email": "Votre adresse e-mail",
+      "message": "Votre message",
+      "sending": "Envoi en cours...",
+      "submit": "Envoyer le message",
+      "success": "Votre message a été envoyé avec succès.",
+      "error": "Une erreur s'est produite. Veuillez réessayer."
+    }
   }
 }
