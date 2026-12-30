@@ -1,8 +1,9 @@
 import { useLocation, useNavigate, useParams } from "react-router-dom";
+import { UsIcon, FrIcon } from "@/components/common/flags";
 
 const LANGUAGES = [
-  { code: "en", label: "EN", name: "English" },
-  { code: "fr", label: "FR", name: "Français" },
+  { code: "en", name: "English", Icon: UsIcon },
+  { code: "fr", name: "Français", Icon: FrIcon },
 ];
 
 function LanguageSwitcher() {
@@ -29,14 +30,23 @@ function LanguageSwitcher() {
 
   const nextLanguage = currentLanguage === "en" ? "fr" : "en";
 
+  const CurrentIcon = LANGUAGES.find(
+    (language) => language.code === currentLanguage,
+  ).Icon;
+
+  const nextLanguageName = LANGUAGES.find(
+    (language) => language.code === nextLanguage,
+  ).name;
+
   return (
     <button
       type="button"
       onClick={switchLanguage}
-      aria-label={`Switch language to ${LANGUAGES.find((language) => language.code === nextLanguage).name}`}
-      className="text-sm font-medium text-(--text-secondary) hover:text-(--text-primary) transition-colors cursor-pointer"
+      aria-label={`Switch language to ${nextLanguageName}`}
+      title={`Switch language to ${nextLanguageName}`}
+      className="p-1 transition hover:text-(--text) cursor-pointer"
     >
-      {LANGUAGES.find((language) => language.code === currentLanguage).label}
+      <CurrentIcon className="h-5 w-5 rounded-full overflow-hidden" />
     </button>
   );
 }

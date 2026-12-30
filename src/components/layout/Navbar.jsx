@@ -25,7 +25,7 @@ function Navbar() {
 
   return (
     <>
-      <header className="top-0 z-50 bg-(--background)">
+      <header className="relative z-50 bg-(--background)">
         <div className="mx-auto grid h-14 max-w-7xl grid-cols-3 items-center px-6">
           <div className="justify-self-start">
             <button
@@ -50,12 +50,18 @@ function Navbar() {
 
             <div className="md:hidden h-4 bg-(--border) w-px mx-2" />
 
-            <LanguageSwitcher />
-
-            <ThemeToggle />
+            <div className="flex items-center gap-3 md:hidden">
+              <LanguageSwitcher />
+              <ThemeToggle />
+            </div>
           </div>
         </div>
       </header>
+
+      <div className="hidden md:flex fixed top-4.5 right-10 z-50 items-center gap-3">
+        <LanguageSwitcher />
+        <ThemeToggle />
+      </div>
 
       <div className={navStyles}>
         <nav className="flex items-center justify-center gap-8 text-[15px] h-16 transition-all">
