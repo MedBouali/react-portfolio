@@ -48,5 +48,47 @@
       "tools": "Outils",
       "other": "Autres"
     }
+  },
+  "projects": {
+    "eyebrow": "Projets",
+    "title": "Réalisations",
+    "links": {
+      "github": "GitHub",
+      "live": "Démo"
+    },
+    "items": {
+      "sketchBoard": {
+        "title": "Sketch Board",
+        "description": "Une application de dessin interactive développée en JavaScript natif, mettant en pratique la manipulation du DOM, la gestion des événements et la génération dynamique de grilles."
+      },
+      "webCalculator": {
+        "title": "Calculatrice Web",
+        "description": "Une calculatrice simple et adaptative permettant d'effectuer les opérations arithmétiques de base grâce à une interface épurée."
+      },
+      "momentum": {
+        "title": "Momentum",
+        "description": "Une application minimaliste de gestion de tâches conçue pour aider les utilisateurs à rester concentrés et organisés grâce à une interface claire et sans distractions."
+      },
+      "caffeineLog": {
+        "title": "CaffeineLog",
+        "description": "Une application simple de suivi de la consommation quotidienne de caféine, permettant aux utilisateurs de surveiller leur consommation et de respecter des limites saines."
+      },
+      "watchWise": {
+        "title": "WatchWise",
+        "description": "Une application web de découverte de films qui permet aux utilisateurs de parcourir, rechercher et explorer des films grâce à une interface épurée et adaptative."
+      },
+      "portfolio": {
+        "title": "Site Portfolio",
+        "description": "Portfolio personnel développé avec React et Tailwind CSS."
+      },
+      "synergyTech": {
+        "title": "SynergyTech",
+        "description": "Un projet web axé sur les technologies, développé pour la marque SynergyTech."
+      },
+      "savorly": {
+        "title": "Savorly",
+        "description": "Une application de découverte de recettes permettant d'explorer différentes cuisines, de trouver des plats par catégorie ou ingrédient et d'enregistrer ses recettes préférées dans un livre de cuisine personnel."
+      }
+    }
   }
 }

@@ -48,5 +48,47 @@
       "tools": "Tools",
       "other": "Other"
     }
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Selected Work",
+    "links": {
+      "github": "GitHub",
+      "live": "Live"
+    },
+    "items": {
+      "sketchBoard": {
+        "title": "Sketch Board",
+        "description": "An interactive drawing application built with vanilla JavaScript, demonstrating DOM manipulation, event handling, and dynamic grid rendering."
+      },
+      "webCalculator": {
+        "title": "Web Calculator",
+        "description": "A simple and responsive calculator that performs basic arithmetic operations with a clean user interface."
+      },
+      "momentum": {
+        "title": "Momentum",
+        "description": "A minimalist todo list app designed to help users stay focused and organized with a clean and distraction-free interface."
+      },
+      "caffeineLog": {
+        "title": "CaffeineLog",
+        "description": "A simple tracking app to monitor daily caffeine intake and help users stay within healthy limits."
+      },
+      "watchWise": {
+        "title": "WatchWise",
+        "description": "A movie discovery web app that lets users browse, search, and explore films with a clean and responsive interface."
+      },
+      "portfolio": {
+        "title": "Portfolio Website",
+        "description": "Personal portfolio built with React and Tailwind CSS."
+      },
+      "synergyTech": {
+        "title": "SynergyTech",
+        "description": "A technology-focused web project for the SynergyTech brand."
+      },
+      "savorly": {
+        "title": "Savorly",
+        "description": "A recipe discovery app for exploring cuisines, finding meals by category or ingredient, and saving favorite recipes to a personal cookbook."
+      }
+    }
   }
 }

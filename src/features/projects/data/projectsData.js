@@ -10,6 +10,7 @@ import synergyTechImg from "@/assets/images/projects/synergytech.png";
 export const PROJECTS_DATA = [
   {
     id: 1,
+    translationKey: "sketchBoard",
     title: "Sketch Board",
     description:
       "An interactive drawing application built with vanilla JavaScript, demonstrating DOM manipulation, event handling, and dynamic grid rendering.",
@@ -20,6 +21,7 @@ export const PROJECTS_DATA = [
   },
   {
     id: 2,
+    translationKey: "webCalculator",
     title: "Web Calculator",
     description:
       "A simple and responsive calculator that performs basic arithmetic operations with a clean user interface.",
@@ -30,6 +32,7 @@ export const PROJECTS_DATA = [
   },
   {
     id: 3,
+    translationKey: "momentum",
     title: "Momentum",
     description:
       "A minimalist todo list app designed to help users stay focused and organized with a clean and distraction-free interface.",
@@ -40,6 +43,7 @@ export const PROJECTS_DATA = [
   },
   {
     id: 4,
+    translationKey: "caffeineLog",
     title: "CaffeineLog",
     description:
       "A simple tracking app to monitor daily caffeine intake and help users stay within healthy limits.",
@@ -50,6 +54,7 @@ export const PROJECTS_DATA = [
   },
   {
     id: 5,
+    translationKey: "watchWise",
     title: "WatchWise",
     description:
       "A movie discovery web app that lets users browse, search, and explore films with a clean and responsive interface.",
@@ -60,6 +65,7 @@ export const PROJECTS_DATA = [
   },
   {
     id: 6,
+    translationKey: "portfolio",
     title: "Portfolio Website",
     description: "Personal portfolio built with React and Tailwind CSS.",
     tech: [
@@ -76,6 +82,7 @@ export const PROJECTS_DATA = [
   },
   {
     id: 7,
+    translationKey: "synergyTech",
     title: "SynergyTech",
     description: "A technology-focused web project for the SynergyTech brand.",
     tech: [
@@ -91,6 +98,7 @@ export const PROJECTS_DATA = [
   },
   {
     id: 8,
+    translationKey: "savorly",
     title: "Savorly",
     description:
       "A recipe discovery app for exploring cuisines, finding meals by category or ingredient, and saving favorite recipes to a personal cookbook.",
