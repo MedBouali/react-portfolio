@@ -90,5 +90,76 @@
         "description": "Une application de découverte de recettes permettant d'explorer différentes cuisines, de trouver des plats par catégorie ou ingrédient et d'enregistrer ses recettes préférées dans un livre de cuisine personnel."
       }
     }
+  },
+  "resume": {
+    "eyebrow": "CV",
+    "title": "Parcours professionnel",
+    "download": "Télécharger",
+    "sections": {
+      "experience": "Expérience professionnelle",
+      "education": "Formation",
+      "skills": "Compétences",
+      "languages": "Langues",
+      "certifications": "Certifications"
+    },
+    "experience": [
+      {
+        "role": "Développeur Frontend (Stage)",
+        "highlights": [
+          "Contribution au développement Frontend de quatre produits : Marketplace,New Marketplace, Backoffice et New Backoffice.",
+          "Développement de pages responsive et de composants UI réutilisables à partir de maquettes Figma avec React et Next.js.",
+          "Développement et maintenance de tests front-end pour des applications React et Next.js à l'aide de Vitest et React Testing Library.",
+          "Optimisation du SEO technique de New Marketplace : composants SEO réutilisables, métadonnées, sitemap et robots.txt."
+        ]
+      },
+      {
+        "role": "Développeur Web Freelance",
+        "highlights": [
+          "Développement d'un site web responsive pour une entreprise de services technologiques, à partir des besoins métier.",
+          "Conception et mise en œuvre d'un système de gestion des stocks avec contrôle d'accès basé sur les rôles (RBAC).",
+          "Conception et développement d'un système de gestion des rendez-vous et des workflows utilisateurs."
+        ]
+      },
+      {
+        "role": "Formateur en programmation",
+        "highlights": [
+          "Formation en programmation et développement web pour des étudiants débutants et intermédiaires.",
+          "Enseignement du C, de l'OOP, HTML, CSS et JavaScript."
+        ]
+      },
+      {
+        "role": "Développeur Web (Stage)",
+        "highlights": [
+          "Développement d'une application web de gestion des plannings du personnel infirmier et des workflows.",
+          "Implémentation du RBAC et d'interfaces responsive."
+        ]
+      }
+    ],
+    "education": {
+      "degree": "Licence en informatique",
+      "location": "États-Unis"
+    },
+    "skills": {
+      "categories": {
+        "Languages": "Langages",
+        "Frameworks & Libraries": "Frameworks et bibliothèques",
+        "Backend & APIs": "Backend et API",
+        "Databases": "Bases de données",
+        "Tools & IDEs": "Outils de développement",
+        "Operating Systems": "Systèmes d'exploitation"
+      }
+    },
+    "languages": {
+      "names": {
+        "English": "Anglais",
+        "French": "Français",
+        "German": "Allemand"
+      },
+      "levels": {
+        "Upper Intermediate (B2)": "Intermédiaire avancé (B2)",
+        "Basic conversational": "Notions de base",
+        "Beginner, currently learning": "Débutant, en cours d'apprentissage"
+      }
+    }
   }
 }

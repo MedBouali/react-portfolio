@@ -90,5 +90,76 @@
         "description": "A recipe discovery app for exploring cuisines, finding meals by category or ingredient, and saving favorite recipes to a personal cookbook."
       }
     }
+  },
+  "resume": {
+    "eyebrow": "Resume",
+    "title": "Overview",
+    "download": "Download",
+    "sections": {
+      "experience": "Experience",
+      "education": "Education",
+      "skills": "Skills",
+      "languages": "Languages",
+      "certifications": "Certifications"
+    },
+    "experience": [
+      {
+        "role": "Frontend Developer Intern",
+        "highlights": [
+          "Contributed to frontend development across four products: Marketplace, New Marketplace, Backoffice, and New Backoffice.",
+          "Developed responsive pages and reusable UI components with React and Next.js, translating Figma designs into production-ready interfaces.",
+          "Developed and maintained frontend tests for React and Next.js applications using Vitest and React Testing Library.",
+          "Improved technical SEO for the New Marketplace by implementing reusable SEO components, metadata, sitemaps, and robots.txt."
+        ]
+      },
+      {
+        "role": "Freelance Web Developer",
+        "highlights": [
+          "Developed a responsive corporate website for a technology services company, translating business requirements into a modern web interface.",
+          "Designed and implemented an inventory management system with role-based access control (RBAC).",
+          "Designed and implemented a scheduling system for appointment management and user workflows."
+        ]
+      },
+      {
+        "role": "Programming Instructor",
+        "highlights": [
+          "Taught programming and web development to beginner and intermediate students.",
+          "Covered C, OOP, HTML, CSS, and JavaScript."
+        ]
+      },
+      {
+        "role": "Web Development Intern",
+        "highlights": [
+          "Developed a web application for nurse scheduling and workflow management.",
+          "Implemented role-based access and responsive interfaces."
+        ]
+      }
+    ],
+    "education": {
+      "degree": "Bachelor of Science in Computer Science",
+      "location": "United States"
+    },
+    "skills": {
+      "categories": {
+        "Languages": "Languages",
+        "Frameworks & Libraries": "Frameworks & Libraries",
+        "Backend & APIs": "Backend & APIs",
+        "Databases": "Databases",
+        "Tools & IDEs": "Tools & IDEs",
+        "Operating Systems": "Operating Systems"
+      }
+    },
+    "languages": {
+      "names": {
+        "English": "English",
+        "French": "French",
+        "German": "German"
+      },
+      "levels": {
+        "Upper Intermediate (B2)": "Upper Intermediate (B2)",
+        "Basic conversational": "Basic conversational",
+        "Beginner, currently learning": "Beginner, currently learning"
+      }
+    }
   }
 }

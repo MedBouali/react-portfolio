@@ -1,19 +1,20 @@
-import { Container, SectionTitle } from "@/components/ui"
-import { ResumeContent } from "@/features/resume"
+import { useTranslation } from "react-i18next";
+
+import { Container, SectionTitle } from "@/components/ui";
+import { ResumeContent } from "@/features/resume";
 
 function Resume() {
-    return (
-        <Container className="py-16">
-            <SectionTitle
-                eyebrow="Resume"
-                title="Overview"
-            />
+  const { t } = useTranslation();
 
-            <div className="p-6 ">
-                <ResumeContent />
-            </div>
-        </Container>
-    )
+  return (
+    <Container className="py-16">
+      <SectionTitle eyebrow={t("resume.eyebrow")} title={t("resume.title")} />
+
+      <div className="p-6">
+        <ResumeContent />
+      </div>
+    </Container>
+  );
 }
 
-export default Resume
+export default Resume;
