@@ -16,5 +16,15 @@
   },
   "footer": {
     "builtWith": "Built with React & Tailwind CSS"
+  },
+  "home": {
+    "hero": {
+      "availability": "Open to frontend opportunities",
+      "name": "Mohammed Bouali",
+      "role": "Frontend Developer",
+      "description": "I build accessible, responsive web applications with React, Next.js, and TypeScript, combining clean architecture with polished, intuitive interfaces.",
+      "viewProjects": "View My Projects",
+      "downloadResume": "Download Resume"
+    }
   }
 }

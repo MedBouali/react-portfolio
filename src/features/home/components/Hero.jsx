@@ -1,13 +1,17 @@
 import { motion } from "framer-motion";
+import { useTranslation } from "react-i18next";
+import { useParams } from "react-router-dom";
+
 import { fadeIn } from "@/lib/animations";
 import { SocialLinks } from "@/components/common";
 import { HeroDescription, TechStackBackground } from "@/features/home";
 import { Button } from "@/components/ui";
 
 function Hero() {
+  const { t } = useTranslation();
+  const { lang } = useParams();
+
   const heroHeight = "min-h-[calc(100vh-4.5rem)]";
-  const description =
-    "I build accessible, responsive web applications with React, Next.js, and TypeScript, combining clean architecture with polished, intuitive interfaces.";
 
   return (
     <div
@@ -22,40 +26,44 @@ function Hero() {
         className="relative inline-flex items-center gap-2 rounded-full border border-(--border) bg-(--surface) px-3 py-1.5 text-xs font-medium text-(--text-secondary)"
       >
         <span className="size-2 rounded-full bg-emerald-500" />
-        Open to frontend opportunities
+        {t("home.hero.availability")}
       </motion.div>
 
       <motion.h1
         {...fadeIn(0.1)}
         className="relative text-4xl md:text-4xl font-bold tracking-tight text-(--text-primary)"
       >
-        Mohammed Bouali
+        {t("home.hero.name")}
       </motion.h1>
 
       <motion.h2
         {...fadeIn(0.2)}
         className="relative text-lg md:text-2xl font-medium text-primary"
       >
-        Frontend Developer
+        {t("home.hero.role")}
       </motion.h2>
 
-      <HeroDescription text={description} />
+      <HeroDescription text={t("home.hero.description")} />
 
       <motion.div
         {...fadeIn(0.4)}
         className="relative flex flex-col sm:flex-row gap-3"
       >
-        <Button to="/projects" variant="primary">
-          View My Projects
+        <Button to={`/${lang}/projects`} variant="primary">
+          {t("home.hero.viewProjects")}
         </Button>
 
         <Button
-          to="/mohammed-bouali-resume.pdf"
+          to={
+            lang === "fr"
+              ? "/bouali-mohammed-cv.pdf"
+              : "/mohammed-bouali-resume.pdf"
+          }
           variant="outline"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Download Resume
+          {t("home.hero.downloadResume")}
         </Button>
       </motion.div>
 

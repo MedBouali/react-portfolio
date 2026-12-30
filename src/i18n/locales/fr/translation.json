@@ -16,5 +16,15 @@
   },
   "footer": {
     "builtWith": "Réalisé avec React & Tailwind CSS"
+  },
+  "home": {
+    "hero": {
+      "availability": "Disponible pour des opportunités en développement frontend",
+      "name": "Bouali Mohammed",
+      "role": "Développeur Frontend",
+      "description": "Je développe des applications web accessibles et adaptatives avec React, Next.js et TypeScript, en associant une architecture claire à des interfaces soignées et intuitives.",
+      "viewProjects": "Voir mes projets",
+      "downloadResume": "Télécharger mon CV"
+    }
   }
 }
