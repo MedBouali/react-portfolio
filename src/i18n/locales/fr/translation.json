@@ -1,0 +1,20 @@
+{
+  "common": {
+    "home": "Accueil",
+    "about": "À propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "resume": "CV",
+    "contact": "Contact",
+    "downloadResume": "Télécharger le CV",
+    "viewProject": "Voir le projet",
+    "viewCode": "Voir le code",
+    "learnMore": "En savoir plus",
+    "sendMessage": "Envoyer le message",
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite."
+  },
+  "footer": {
+    "builtWith": "Réalisé avec React & Tailwind CSS"
+  }
+}

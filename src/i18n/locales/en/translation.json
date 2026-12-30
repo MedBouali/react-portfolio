@@ -1,0 +1,20 @@
+{
+  "common": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "resume": "Resume",
+    "contact": "Contact",
+    "downloadResume": "Download Resume",
+    "viewProject": "View Project",
+    "viewCode": "View Code",
+    "learnMore": "Learn More",
+    "sendMessage": "Send Message",
+    "loading": "Loading...",
+    "error": "Something went wrong."
+  },
+  "footer": {
+    "builtWith": "Built with React & Tailwind CSS"
+  }
+}

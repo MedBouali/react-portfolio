@@ -1,8 +1,8 @@
 export const NAV_LINKS = [
-    { name: "Home", path: "/" },
-    { name: "About", path: "/about" },
-    { name: "Skills", path: "/skills" },
-    { name: "Projects", path: "/projects" },
-    { name: "Resume", path: "/resume" },
-    { name: "Contact", path: "/contact" },
-]
+  { key: "home", path: "/" },
+  { key: "about", path: "/about" },
+  { key: "skills", path: "/skills" },
+  { key: "projects", path: "/projects" },
+  { key: "resume", path: "/resume" },
+  { key: "contact", path: "/contact" },
+];
